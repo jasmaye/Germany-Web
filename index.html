@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Oktoberfest - Tradiciones Bávaras </title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <meta name="description" content="Bienvenido al sitio informativo sobre el Oktoberfest">
+    
+    <link rel="preload" as="image" href="img/banner.webp" fetchpriority="high">
+
+</head>
+
+<body>
+
+<header class="header-azul">
+    <div class="banner" role="img" aria-label="Mujer con vestimenta tradicional bávara sosteniendo dos jarras de cervezas"></div>
+<div id="mensaje-bienvenida" class="banner-msg">
+      <h2 id="texto-saludo">¡Bienvenido al Oktoberfest!</h2>
+</div>
+
+    
+<h1 id="titulo">Oktoberfest</h1>
+<p id="subtitulo">Tradiciones Bávaras de Alemania</p>
+
+<button 
+id="btn-idioma" aria-label="Cambiar idioma a inglés">English
+</button>
+
+<nav>
+<ul class="nav-links">
+    <li><a href="index.html" id="menu-inicio">Inicio</a></li>
+    <li class="dropdown" id="dropdown-menu">
+    <a href="tradiciones.html" id="menu-tradiciones">Tradiciones ▾</a>
+    <ul class="dropdown-content" id="submenu">
+         <li><a id="sub-vestimenta" href="tradiciones.html#vestimenta">Vestimenta</a></li>
+        <li><a id="sub-musica" href="tradiciones.html#musica">Música</a></li>
+        <li><a id="sub-gastro" href="tradiciones.html#gastronomia">Gastronomía</a></li>
+        <li><a id="sub-cerve" href="tradiciones.html#cervecerias">Cervecerías</a></li>
+    </ul>
+</li> 
+
+    <li><a href="historia.html" id="menu-historia">Historia</a></li>
+  </ul>   
+ </nav>
+</header>
+
+
+<main>
+    <section class="slider-container">
+        <div class="slider" id="slider">
+            <img src="img/banner.webp" alt="Ambiente del festival" class="slide active">
+            <img src="img/historia.webp" alt="Historia y traciones" class="slide">
+            <img src="img/cervecerias.webp" alt="Cervecerías tradicionales" class="slide">
+        </div>
+        
+        <div class="slider-controls">
+            <button id="prev-btn" aria-label="imagen anterior"> &lt; </button>
+            <button id="next-btn" aria-label="imagen siguiente"> &gt; </button>
+        </div>
+    </section>
+
+
+<section aria-labelledby="seccion-titulo">
+<h2 id="seccion-titulo">Celebración cultural a nivel mundial</h2>
+<p id="seccion-texto">
+    El Oktoberfest es uno de los festivales más representativos de Alemania que combina tradición, historia y cultura bávara.
+</p>
+</section>
+
+    
+<section class="contenedor-tarjetas">
+    <article class="card">
+        <img src="img/historia.webp" alt="ilustración historia del oktobeerfest en 1810">
+        <h3 id="card-historia-titulo">Historia</h3>
+        <p id="card-historia-desc">Descubre el origen del Oktoberfest.</p>
+    </article>
+    
+    
+    <article class="card">
+        <img src="img/vestimenta.webp" alt="Personas vistiendo trajes Tradicionales">
+        <h3 id="card-trad-titulo">Tradiciones</h3>
+        <p id="card-trad-desc">Trajes típicos, música y Cervecerias </p>
+    </article>
+
+    <article class="card">
+        <img src="img/cervecerias.webp" alt="gastronomía típica bávara">
+        <h3 id="card-gastro-titulo">Gastronomia</h3>
+        <p id="card-gastro-desc">Deléitate con los platos típicos del festival </p>
+    </article> 
+ </section>
+</main>
+
+<footer>
+<p>
+    Sitio informativo sobre el Oktoberfest y Tradiciones bávaras 2026 
+</p>
+</footer>
+
+<script src="js/script.js" defer></script>
+
+</body>
+</html>
